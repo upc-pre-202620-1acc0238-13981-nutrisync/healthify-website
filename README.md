@@ -35,7 +35,7 @@ Static landing page for Healthify, a clinical tool that connects nutritionists a
 
 ## Testimonials
 
-The two quotes on Home are a draft not yet confirmed by their authors. They live only in `js/i18n.js` (`quote_*` keys, ES and EN).
+The two quotes on Home were confirmed by their authors. They live only in `js/i18n.js` (`quote_*` keys, ES and EN).
 
 ## Internationalization
 
